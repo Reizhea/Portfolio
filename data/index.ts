@@ -172,7 +172,7 @@ export const navItems = [
     id: 2,
     company: "The Boring Education",
     role: "Software Developer Intern",
-    dateRange: "April 2026 - August 2026",
+    dateRange: "April 2026 - October 2026",
     highlights: ["Reusable components", "Responsive interfaces", "API integration"],
     tech: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "REST APIs", ],
     bullets: [
